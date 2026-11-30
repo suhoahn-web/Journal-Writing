@@ -84,3 +84,4 @@ How to use it:
 - H6 Reference style is consistent; sources not in English carry an English title and a language tag.
 - H7 The file set is complete and clean: no tracked changes, comments, leftover placeholders, internal notes or characters from another script.
 - H8 Reporting of sex and gender: applicability considered (expected: not applicable).
+- H9 The whole guide for authors has been read on the day of the check, from a saved copy of the full page, and every sentence that states a requirement ("must", "required", "avoid", "do not", a number) has a row with a verdict. A guide read weeks earlier, or read for one topic only, does not count: in the paper this item came from, a reading of the guide for the rules on table notes found three unrelated requirements that eight earlier rounds had not checked (no keyword containing "of", the DOI of each cited preprint, and deposit of the research data with a link at submission).

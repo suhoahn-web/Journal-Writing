@@ -7,6 +7,12 @@ Before the first search, write the protocol: databases, search strings, period, 
 - Search log: one row per search with date, database, exact string and number of hits.
 - Screening file: one row per candidate with the stage reached (hits, after duplicates, title and abstract, full text, included) and the reason for exclusion.
 
+Then citation chaining from the core papers of each stream (Webster & Watson, 2002):
+
+- Backward: read the reference list of each core paper and screen the items not yet in the bibliography.
+- Forward: list the papers that cite each core paper (a citation index or a scholarly index's "cited by"), newest first, and screen them. Forward search is what finds the recent papers a referee expects.
+- Log each chaining round in the search log with the seed paper, direction and the number of new candidates; stop a direction when a round adds no new relevant paper.
+
 Report the counts at each stage as a flow, in the manner of PRISMA 2020 (Page et al., 2021). The flow is what lets a referee see that the review was systematic.
 
 ## Bibliography file
@@ -29,6 +35,8 @@ After the automatic routes and one user list, stop trying. A paper that is impor
 Record which version was read. Any number copied from an accepted manuscript, arXiv or working-paper version carries a verify flag in every later document until the published version is checked. Journals whose indexing is uncertain carry a verify flag until the Master Journal List is checked, which usually needs the user's account.
 
 ## Sources
+
+- Webster, J., & Watson, R. T. (2002). Analyzing the past to prepare for the future: Writing a literature review. *MIS Quarterly*, 26(2), xiii–xxiii.
 
 - Page, M. J., McKenzie, J. E., Bossuyt, P. M., et al. (2021). The PRISMA 2020 statement: An updated guideline for reporting systematic reviews. *BMJ*, 372, n71.
 - Tranfield, D., Denyer, D., & Smart, P. (2003). Towards a methodology for developing evidence-informed management knowledge by means of systematic review. *British Journal of Management*, 14(3), 207–222.

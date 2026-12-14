@@ -24,6 +24,10 @@ The most important table for the design ([principle 26](../../PRINCIPLES.md)). O
 
 Below it, a short note on which method wins under which data conditions (length, frequency, intermittency, covariates, scale) and why. Every method choice in the research design cites rows of this table; a choice with no row is labelled as the author's judgement. Keep the table as CSV generated from the reading records ([principle 6](../../PRINCIPLES.md)), not as a hand-edited spreadsheet.
 
+## Reference-depth profile
+
+Before synthesis, build a profile from five to ten recent articles in the target journal on related topics: number of references, share from the last five years, share from the target journal, and the main streams cited. It sets the target for the manuscript's reference list and tells the review where more reading is needed. Keep it as a small table generated from the counted lists.
+
 ## Synthesis
 
 1. Evidence table by stream with one line per paper and the finding that matters for this study, plus the method-performance table above.

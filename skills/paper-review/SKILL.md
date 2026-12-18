@@ -27,14 +27,17 @@ Apply the repository's [working principles](../../PRINCIPLES.md) throughout.
 
 1. Submission-critical: inconsistencies in samples, numbers, results, tables/figures, objectives, variables, models, abbreviations, citations/references, authorship, declarations, anonymity, or journal format; unsupported novelty or causality.
 2. Completeness: gap clarity, paragraph connections, reproducibility, results/discussion separation, interpretations, implications, limitations, and conventional language.
-3. Copyediting: grammar, articles, prepositions, tense, terminology, decimals, capitalization, hyphenation, captions, fonts, and spacing.
+3. Copyediting: excess style words and participle clauses against the target journal, grammar, articles, prepositions, tense, terminology, decimals, capitalization, hyphenation, captions, fonts, and spacing.
 
 Working notes, assembly headers, "(File: …)" caption notes and verify flags stay in the markdown source until the submission file is produced, and the submission-and-visuals checklist strips them then.
 
 Do not claim to detect a speculative AI watermark. Inspect actual metadata, comments, tracked changes, hidden text, working notes, placeholders, document properties, and required AI disclosure.
+
+Run the language and AI-style check ([references/language-and-ai-style.md](references/language-and-ai-style.md)) on the whole manuscript once the content is stable and again on the submission files: chat residue is zero (the script stops the build), excess style words and sentence-final participle clauses are compared with pre-2023 articles of the target journal rather than banned, every sentence of the abstract, introduction and conclusion carries this paper's own content, and the AI-use declaration is written from the writing-stage log in the publisher's current form. AI use is disclosed, never hidden; a detector score is not a target, because detectors misjudge non-native English and reward ornate wording.
 
 ## References to read when needed
 
 - Section checks: [references/section-checklists.md](references/section-checklists.md)
 - Citation verification: [references/citations-and-evidence.md](references/citations-and-evidence.md)
 - Visuals and submission package: [references/submission-and-visuals.md](references/submission-and-visuals.md)
+- Language and AI style, AI-use declaration: [references/language-and-ai-style.md](references/language-and-ai-style.md) and [scripts/ai_style_check.py](scripts/ai_style_check.py)

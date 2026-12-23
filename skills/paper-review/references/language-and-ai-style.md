@@ -38,8 +38,8 @@ The benchmark folder holds five to ten articles of the target journal published 
 ## What not to adopt from the book
 
 - Expanding text with "make a longer abstract" or "expand within 250 words", or choosing from lists of model-generated synonyms (pp. 57–66): this produces the excess vocabulary of step 2 and conflicts with principle 14.
-- Deleting references to lower the similarity score (p. 137): conflicts with principle 27; the book gives no evidence for it.
-- Citing likely reviewers, or citing three recent papers of the target journal for that reason (pp. 112, 168): citations carry evidence only; the target-journal share is managed through the reference profile of principle 27.
+- Deleting references to lower the similarity score (p. 137): conflicts with principle 30; the book gives no evidence for it.
+- Citing likely reviewers, or citing three recent papers of the target journal for that reason (pp. 112, 168): citations carry evidence only; the target-journal share is managed through the reference profile of principle 30.
 - Adding DOIs or choosing journals with ChatGPT (pp. 46, 143): in the book's own example only six of ten references received a valid DOI. References are built by code from reading records, journals from official pages.
 
 ## Report

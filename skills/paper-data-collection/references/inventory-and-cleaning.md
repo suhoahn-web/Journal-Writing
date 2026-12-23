@@ -19,3 +19,15 @@ One shared notes file for all supplied files. Each entry: name, path, size, form
 - One script per processed table, re-runnable from the raw files, with the cleaning rules as code and comments.
 - Scripts print summaries, not whole tables.
 - Units in column names; conversion factors as named constants.
+
+## Choosing the main dataset
+
+- Candidate table columns: content, unit of analysis, strengths, weaknesses, licence and download conditions, journal papers that used it (search a scholarly index filtered to journals).
+- Fit to the original experiment beats fame: a dataset whose number of units, period and frequency match the experiment being transplanted becomes the main dataset (in practice, the nine wind farms of an energy regression-market study mapped to ten retail stores; Pinson, Han & Kazempour, 2022).
+- A dataset without journal use is kept for robustness only.
+- Keep a short process log for the selection: order of steps, tools, results and blocked routes.
+
+## Sources
+
+- Choi, H., & Varian, H. (2012). Predicting the present with Google Trends. *Economic Record*, 88(s1), 2–9.
+- Pinson, P., Han, L., & Kazempour, J. (2022). Regression markets and application to energy forecasting. *TOP*, 30(3), 533–573.

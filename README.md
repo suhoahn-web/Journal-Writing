@@ -15,6 +15,18 @@ In the order of a paper's life ([CLAUDE.md](CLAUDE.md) gives the same order with
 5. `paper-writing`: key-paper-guided, paragraph- and sentence-level manuscript writing and assembly.
 6. `paper-review`: section-by-section, minor-revision-scale submission review.
 
+`journal-writing` is the entry point: it holds the stage order above and hands over to the skill of the current stage. Its order and rules are the same as in [CLAUDE.md](CLAUDE.md); change both together.
+
+## Use it everywhere in Claude
+
+The repository is also a Claude plugin, so an account can load the skills in every chat and project and follow this repository's updates:
+
+1. Open [Customize > Plugins](https://claude.ai/customize/plugins), select **Add > Add marketplace** and enter `suhoahn-web/Journal-Writing`.
+2. Add the **Journal Writing** plugin from that marketplace.
+3. Turn on **Sync automatically** for the marketplace.
+
+The manifests in `.claude-plugin/` leave out `version` on purpose, so that every merged change counts as an update.
+
 ## Stage boundaries
 
 Each skill ends with a deliverable the user confirms before the next skill starts, so writing and review do not silently redesign the study, recollect data or rerun analyses. Two lessons from use: the literature review of full texts comes before the design is frozen (an abstract-level prior-work table is not enough), and a draft written before the review is set aside and redone.

@@ -1,6 +1,6 @@
 ---
 name: paper-data-collection
-description: Turn a confirmed data plan into inventoried, cleaned and documented datasets ready for analysis, including download instructions for sources the working environment cannot reach, file inventories, cleaning decisions and an exploratory check of the design's premises. Use after the topic is confirmed, in parallel with or before the literature review. Do not use for modelling or results.
+description: Turn a confirmed data plan into inventoried, cleaned and documented datasets ready for analysis, including download instructions for sources the working environment cannot reach, file inventories, cleaning decisions and an exploratory check of the design's premises. Use after the topic is confirmed and the literature review is done. Do not use for modelling or results.
 ---
 
 # Paper Data Collection

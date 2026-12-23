@@ -17,7 +17,7 @@ Group papers by concept, not by author: rows are papers, columns are the concept
 
 ## Method-performance evidence table
 
-The most important table for the design ([principle 26](../../PRINCIPLES.md)). One row per paper that reports a method comparison:
+The most important table for the design ([principle 29](../../PRINCIPLES.md)). One row per paper that reports a method comparison:
 
 | Paper (flag) | Object and data | Proposed method | Baselines | Metric | Difference (number) | Why it did better (authors' explanation) | Statistical test | Limitation |
 |---|---|---|---|---|---|---|---|---|

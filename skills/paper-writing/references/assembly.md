@@ -4,7 +4,7 @@
 - Run paragraph and sentence-count checks against the drafting ledger.
 - Place each table or figure after its first substantive body reference when journal rules permit.
 - Ensure numbering and body references are complete and sequential.
-- Use concise titles ([principle 28](../../../PRINCIPLES.md)). A title names what the exhibit shows (quantity, unit or sample, and the scope that tells it apart from neighbouring exhibits) in one line. It carries no finding ("X reduces Y"), no method steps, no abbreviation definitions and no sentence copied from the body. Put definitions, units, sample sizes, significance conventions, tests, and display rules in notes or legends.
+- Use concise titles ([principle 31](../../../PRINCIPLES.md)). A title names what the exhibit shows (quantity, unit or sample, and the scope that tells it apart from neighbouring exhibits) in one line. It carries no finding ("X reduces Y"), no method steps, no abbreviation definitions and no sentence copied from the body. Put definitions, units, sample sizes, significance conventions, tests, and display rules in notes or legends.
 - Check title length by code before assembly: count the words of every table and figure title, compare them with the titles of five to ten recent articles of the target journal, and flag any title longer than the longest of those (or over fifteen words when no profile exists yet). Shorten flagged titles by moving detail to notes, never by dropping information the reader needs.
 - Do not put design-production instructions in captions.
 - Make captions self-contained without repeating the Results narrative.

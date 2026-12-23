@@ -1,6 +1,6 @@
 ---
 name: paper-data-analysis
-description: Write the research design, implement the model, run the experiments in rounds, and deliver results documents with hypothesis verdicts, robustness and the decisions the user must make before writing. Use after the topic is confirmed and the data are collected; the design is revised after the literature review and the experiments rerun. Do not use for topic selection, literature collection or manuscript drafting.
+description: Write the research design, implement the model, run the experiments in rounds, and deliver results documents with hypothesis verdicts, robustness and the decisions the user must make before writing. Use after the literature review is done and the data are collected; if papers read later change the design, the experiments are rerun. Do not use for topic selection, literature collection or manuscript drafting.
 ---
 
 # Paper Data Analysis

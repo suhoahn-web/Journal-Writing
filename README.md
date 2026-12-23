@@ -6,14 +6,14 @@ Read [PRINCIPLES.md](PRINCIPLES.md) first: the author's working criteria that ev
 
 ## Available skills
 
-In the order of a paper's life:
+In the order of a paper's life ([CLAUDE.md](CLAUDE.md) gives the same order with the rules for moving from one stage to the next, and Claude Code project threads load it when they start):
 
-- `paper-ideation`: propose, verify and rank candidate topics; confirm one topic with its research question and data plan.
-- `paper-literature-review`: collect, archive and read about one hundred full-text SCI/SCIE/SSCI papers; derive the gap statement, anchor-paper candidates and design revisions.
-- `paper-data-collection`: inventory, clean and document the datasets; check the design's premises with exploratory analysis.
-- `paper-data-analysis`: write the research design, implement the model, run the experiments in rounds and report results with the decisions the user must make.
-- `paper-writing`: key-paper-guided, paragraph- and sentence-level manuscript writing and assembly.
-- `paper-review`: section-by-section, minor-revision-scale submission review.
+1. `paper-ideation`: propose, verify and rank candidate topics; confirm one topic with its research question and data plan.
+2. `paper-literature-review`: collect, archive and read about one hundred full-text SCI/SCIE/SSCI papers; derive the gap statement, anchor-paper candidates and design revisions.
+3. `paper-data-collection`: inventory, clean and document the datasets; check the design's premises with exploratory analysis.
+4. `paper-data-analysis`: write the research design, implement the model, run the experiments in rounds and report results with the decisions the user must make.
+5. `paper-writing`: key-paper-guided, paragraph- and sentence-level manuscript writing and assembly.
+6. `paper-review`: section-by-section, minor-revision-scale submission review.
 
 ## Stage boundaries
 

@@ -1,0 +1,12 @@
+{
+  "name": "suhoahn-journal-writing",
+  "description": "Workflow skills for empirical journal papers",
+  "owner": { "name": "suhoahn-web" },
+  "plugins": [
+    {
+      "name": "journal-writing",
+      "source": "./",
+      "description": "Ideation, literature review, data collection, analysis, writing and review of an empirical journal paper"
+    }
+  ]
+}

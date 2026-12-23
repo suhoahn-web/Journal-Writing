@@ -9,7 +9,7 @@
 5. Decision rules: when the value of an input depends on how it is used, solve every rung under at least two rules (for example point and quantile planning) rather than one.
 6. Base case and scenario grid, one dimension at a time, with the source of every parameter.
 7. Metrics and units; report in the unit the field uses and in one convertible unit (per kWh of load, per MWh of generation, percent of cost).
-8. Target journal cascade ([principle 20](../../PRINCIPLES.md)) and the paper type the results will support; argue each rung from recent articles of that journal on the same topic, found by filtering a scholarly index by journal and with authors checked on Crossref.
+8. Target journal cascade ([principle 20](../../../PRINCIPLES.md)) and the paper type the results will support; argue each rung from recent articles of that journal on the same topic, found by filtering a scholarly index by journal and with authors checked on Crossref.
 9. Contributions, two or three, each with a reference paper (for information-systems journals, design-science and predictive-analytics positions such as Hevner et al., 2004; Gregor & Hevner, 2013; Shmueli & Koppius, 2011), a differentiation table against the closest papers, and expected reviewer objections with risk, whether the design blocks them, and the papers for the answer. High-risk objections are blocked by changing data or design before running.
 10. Decisions for the user, each with the recommended option.
 

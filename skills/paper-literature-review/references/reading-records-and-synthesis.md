@@ -17,12 +17,12 @@ Group papers by concept, not by author: rows are papers, columns are the concept
 
 ## Method-performance evidence table
 
-The most important table for the design ([principle 29](../../PRINCIPLES.md)). One row per paper that reports a method comparison:
+The most important table for the design ([principle 29](../../../PRINCIPLES.md)). One row per paper that reports a method comparison:
 
 | Paper (flag) | Object and data | Proposed method | Baselines | Metric | Difference (number) | Why it did better (authors' explanation) | Statistical test | Limitation |
 |---|---|---|---|---|---|---|---|---|
 
-Below it, a short note on which method wins under which data conditions (length, frequency, intermittency, covariates, scale) and why. Every method choice in the research design cites rows of this table; a choice with no row is labelled as the author's judgement. Keep the table as CSV generated from the reading records ([principle 6](../../PRINCIPLES.md)), not as a hand-edited spreadsheet.
+Below it, a short note on which method wins under which data conditions (length, frequency, intermittency, covariates, scale) and why. Every method choice in the research design cites rows of this table; a choice with no row is labelled as the author's judgement. Keep the table as CSV generated from the reading records ([principle 6](../../../PRINCIPLES.md)), not as a hand-edited spreadsheet.
 
 ## Reference-depth profile
 

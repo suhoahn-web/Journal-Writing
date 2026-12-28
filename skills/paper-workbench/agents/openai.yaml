@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper Workbench"
+  short_description: "Guide the author through a paper on one page"
+  default_prompt: "Use $paper-workbench to set up or update the workbench page of this paper."

@@ -17,6 +17,8 @@ In the order of a paper's life ([CLAUDE.md](CLAUDE.md) gives the same order with
 
 `journal-writing` is the entry point: it holds the stage order above and hands over to the skill of the current stage. Its order and rules are the same as in [CLAUDE.md](CLAUDE.md); change both together.
 
+`paper-workbench` gives each paper its own page (논문 작업대): it names the author's next task across the six stages, collects answers and requested papers, and shows the manuscript in English and Korean beside the key paper. In a paper's project, ask "논문 작업대 만들어줘". The page file is a template without any paper's content.
+
 ## Use it everywhere in Claude
 
 The repository is also a Claude plugin, so an account can load the skills in every chat and project and follow this repository's updates:
